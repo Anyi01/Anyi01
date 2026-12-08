@@ -12,7 +12,7 @@ I am a researcher at Rochester Institute of Technology, NY, USA.
 - **Representation Learning**: Multi-scale hierarchical graph representation learning and multimodal transfer learning
 
 
-Welcome to visit our Lab page: [AutoMa Lab]([https://auaims.net](https://sites.google.com/view/anyi01))
+Welcome to visit our Lab page: [AutoMa Lab]([[https://auaims.net](https://sites.google.com/view/anyi01)])
 
 ### About me:
 - [ResearchGate](https://www.researchgate.net/profile/Anyi_Li2)
