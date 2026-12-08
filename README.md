@@ -3,7 +3,7 @@
 
 # Hi, I'm Anyi 👋.
 
-I am a PhD student at Auburn University, AL, USA.
+I am a researcher at Rochester Institute of Technology, NY, USA.
 
 **My research interests**: 
 - **Additive Manufacturing (known as 3D printing)**: Defect criticality analysis, multi-axial fatigue life prediction, mechanical fracture, distributed additive manufacturing
@@ -12,9 +12,8 @@ I am a PhD student at Auburn University, AL, USA.
 - **Representation Learning**: Multi-scale hierarchical graph representation learning and multimodal transfer learning
 
 
-Welcome to visit our Lab page: [AIMS Lab](https://auaims.net)
+Welcome to visit our Lab page: [AutoMa Lab]([https://auaims.net](https://sites.google.com/view/anyi01))
 
-Welcome to visit my personal page: [Anyi's Page](https://sites.google.com/view/anyi01)
 ### About me:
 - [ResearchGate](https://www.researchgate.net/profile/Anyi_Li2)
 - [Google Scholar](https://scholar.google.com/citations?user=MZMFRPUAAAAJ&hl=en&oi=ao)
