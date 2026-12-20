@@ -1,42 +1,36 @@
-<!-- <img align="middle" width="300" height="250" src="https://images.unsplash.com/photo-1609347346277-f3abdf2f7106?ixid=MXwxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHw1fHx8ZW58MHx8fA%3D%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60">-->
+# Hi, I'm Anyi 👋
 
+I am an **Assistant Professor** in the Department of Industrial and Systems Engineering at Rochester Institute of Technology (RIT), NY, USA.
 
-# Hi, I'm Anyi 👋.
+## 🔬 Research Interests
 
-I am a researcher at Rochester Institute of Technology, NY, USA.
+My research focuses on developing **intelligent, connected, and autonomous engineering systems** through the integration of AI, manufacturing, and robotics.
 
-**My research interests**: 
-- **Additive Manufacturing (known as 3D printing)**: Defect criticality analysis, multi-axial fatigue life prediction, mechanical fracture, distributed additive manufacturing
-- **Statistical Modeling and Optimization**: Leverage mathematical models, statistical assumptions, and optimization to formulate and make decisions on real-world problems
-- **Federated Learning and Distributed System**: Heterogeneity issues (i.e., non-iid data) in federated learning establish the physically simulated distributed system
-- **Representation Learning**: Multi-scale hierarchical graph representation learning and multimodal transfer learning
+- Physics-Informed and Adaptive AI
+- Federated and Transfer Learning
+- Intelligent Manufacturing and Process Control
+- Robotics and Robot Learning
+- Agentic AI and Autonomous Systems
 
+**Research Vision:** Bridging artificial intelligence and physical systems to advance the future of autonomous manufacturing.
 
-Welcome to visit our Lab page: [AutoMa Lab](https://sites.google.com/view/anyi01)
+## 🌐 Research Lab
 
-### About me:
-- [ResearchGate](https://www.researchgate.net/profile/Anyi_Li2)
-- [Google Scholar](https://scholar.google.com/citations?user=MZMFRPUAAAAJ&hl=en&oi=ao)
-- [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/anyi-ryan-li-0a9739175/)
+Welcome to visit our [**AutoMa Lab**](https://sites.google.com/view/anyi01).
 
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat-square&logo=python&logoColor=darkgreen)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-![LaTeX](https://img.shields.io/static/v1?style=flat-square&message=LaTeX&color=008080&logo=LaTeX&logoColor=FFFFFF&label=)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=Keras&logoColor=white)
-![Overleaf](https://img.shields.io/static/v1?style=flat-square&message=Overleaf&color=47A141&logo=Overleaf&logoColor=FFFFFF&label=)
+We are interested in developing next-generation AI methodologies and autonomous technologies for advanced manufacturing and engineering systems.
 
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Technologies & Tools
 
-Here are some ideas to get you started:
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🤝 Connect with Me
+
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=MZMFRPUAAAAJ&hl=en&oi=ao)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Anyi_Li2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anyi-ryan-li-0a9739175/)
