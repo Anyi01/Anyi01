@@ -33,4 +33,4 @@ We are interested in developing next-generation AI methodologies and autonomous 
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=MZMFRPUAAAAJ&hl=en&oi=ao)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Anyi_Li2)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anyi-ryan-li-0a9739175/)
+[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anyi-ryan-li-0a9739175/](https://www.linkedin.com/in/anyi-li-0a9739175/))
